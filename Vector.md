@@ -1,4 +1,4 @@
-# Vector
+# Description
 
 Vector is inherited from the Matrix class.
 
