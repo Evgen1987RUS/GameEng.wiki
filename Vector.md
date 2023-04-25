@@ -1,6 +1,6 @@
 # Description
 
-Vector is inherited from the Matrix class.
+Vector is inherited from the Matrix class. It is used to represent a vector.
 
 # Constructor
 
