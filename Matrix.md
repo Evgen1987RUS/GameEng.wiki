@@ -1,4 +1,4 @@
-# Overview
+# Description
 
 Matrix class contains an array, which is represented as a matrix.
 
