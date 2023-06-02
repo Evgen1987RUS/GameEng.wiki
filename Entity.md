@@ -14,4 +14,4 @@ Class for defining entites that are put into the game
 
 ## Overloads
 
-`public Entity this[string property]` - overload for [] brackets, runs `GetProperty` method.
+`public Entity this[string property]` - overload for [ ] brackets, runs `GetProperty` method.
