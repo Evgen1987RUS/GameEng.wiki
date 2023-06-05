@@ -7,4 +7,8 @@
 * New class `EntitiesList`: a class which contains ALL entitiess that were added to the game;
 * New class `Game`: a class with the functionalities that are required to make the game operational (e. g. methods `Run()`, `Exit()`, `Update()`).
 * New class `GameObject`: a class that inherits from the `Entity` class. Made for manipulating objects in the game.
-*New class `GameCamera`: a class for the camera, contains different constructors for different cameras
+* New class `GameCamera`: a class for the camera, contains different constructors for different cameras
+
+# Change Log @ 05.06.2023
+
+* Remake of `Generate()` method from `Identifier` class. Now generates an identifier by incrementing the previous identifier.
