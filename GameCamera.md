@@ -2,6 +2,7 @@ Inherited class from GameObject class. Implements camera for the game.
 
 ## Constructors
 
+
 `public GameCamera(CoordinateSystem coordinateSystem, Point point, Vector direction, float fov, float drawDistance) : base(coordinateSystem, point, direction)` - camera constructed with just the fov and draw distance.
 
 `public GameCamera(CoordinateSystem coordinateSystem, Point point, Vector direction, float fov, float vfov, float drawDistance) : base(coordinateSystem, point, direction)` - camera constructed with the fov and vfov as well as draw distance.
