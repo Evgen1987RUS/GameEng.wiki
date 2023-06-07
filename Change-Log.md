@@ -21,4 +21,5 @@
 * New method `Length()` for `VectorSpace` class. Returns the length of the vector with the respect to the set basis.
 * New abstract method `IntersectionDistance(Ray ray)` for `GameObject` class. Calculates the distance from the starting point of a certain ray to it's intersection point with the object. The method need to be abstract since every object will have individual calculations.
 * New method `GetRays(int horizontalBlocks, int verticalBlocks)` for `Ray` class. Writes down all of the rays that are sent to the screen in an array[,] of rays.
-
+* New class `GameHyperPlane` for drawing the hyperplane for the game.
+* `IntersectionDistance(Ray ray)` method override for the `GameHyperPlane` class.
