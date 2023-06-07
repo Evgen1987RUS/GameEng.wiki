@@ -1,4 +1,4 @@
-Inherited class from GameObject class. Implements camera for the game.
+Inherited class from Entity class. Implements camera for the game.
 
 ## Constructors
 
