@@ -30,6 +30,4 @@ public override float? IntersectionDistance(Ray ray)
         }
 ```
 
-`public override void PlanarRotation(int axis1, int axis2, float angle)` - TODO :
-
-`public override void Rotation_3D(float angleX, float angleY, float angleZ)` - TODO :
+`public override void Rotation_3D(float angleX, float angleY, float angleZ)` - rotates the hyper plane in 3d.
