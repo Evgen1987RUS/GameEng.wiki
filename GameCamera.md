@@ -13,4 +13,4 @@ Inherited class from GameObject class. Implements camera for the game.
 
 ## Methods
 
-        
+`public Ray[,] GetRays(int horizontalBlocks, int verticalBlocks)` - returns an array of all rays that are sent from the camera.
