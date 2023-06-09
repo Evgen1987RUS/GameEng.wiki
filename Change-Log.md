@@ -1,3 +1,14 @@
+# Change Log @ 09.06.2023
+
+* Fixed "fisheye effect" in `GetRays` method.
+* Fixed potential bug when normalizing rays (length of a ray could have been equal to zero and return an error).
+* New calss `GameHyperEllipsoid` for actions with a hyper ellipsoid.
+* New method `public override float? IntersectionDistance(Ray ray)` - calculates the distance to the intersaction point of a ray with the hyper ellipsoid.
+* New method `Rotation_3D(float angleX, float angleY, float angleZ)` for `GameHyperEllipsoid`. Rotates the ellipsoid by set angles.
+* New class `GameCanvas`. Used to draw the objects on the screen.
+* New method `public void Draw()`. It is used to draw the object on the canvas.
+* New method `public void Update(GameCamera gameCamera)`. It is used to update the camera.
+
 # Change Log @ 07.06.2023
 
 * New method `Normalize()` for `Ray` class. Normalizes the ray's direction vector. +Test
