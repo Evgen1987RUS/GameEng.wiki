@@ -8,6 +8,20 @@
 * New class `GameCanvas`. Used to draw the objects on the screen.
 * New method `public void Draw()`. It is used to draw the object on the canvas.
 * New method `public void Update(GameCamera gameCamera)`. It is used to update the camera.
+* New class `EventSystem`. Handles all of the events and harbors all of the methods tied to the events to make them operational. 
+### New methods for this class:
+
+`public void Add(string name)` - adds a new event into the dictionary.
+
+`public void Remove(string name)` - removes an event from the dictionary.
+
+`public void Handle(string name, Action method)` - adds a new method to the specified event. 
+
+`public void RemoveHandled(string name, Action method)` - removes a method from the specified event.
+
+`public void Trigger(string name)` - activates all of the methods that are bound to the specified event.
+
+`public List<Action> GetHandled(string name)` - returns the list of methods bound to the specified event.
 
 # Change Log @ 07.06.2023
 
