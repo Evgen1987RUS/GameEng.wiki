@@ -17,3 +17,7 @@ Class for catching events, e. g. inputs.
 `public void Trigger(string name)` - activates all of the methods that are bound to the specified event.
 
 `public List<Action> GetHandled(string name)` - returns the list of methods bound to the specified event.
+
+## Overloads
+
+`public List<Action> this[string name]` - overload for [ ], functions the same way as `GetHandled` method: returns all methods bound to the specified event.
