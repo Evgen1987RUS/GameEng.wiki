@@ -2,7 +2,7 @@ The space to draw the objects on.
 
 ## Constructor
 
-`public GameCanvas(int horizontal, int vertical)`
+`public GameCanvas(GameConfiguration config, Game game)`
 
 ## Methods
 
