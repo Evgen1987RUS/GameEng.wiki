@@ -12,6 +12,8 @@ Class for storaging all entities that were defined.
 
 `public Entity GetEntity(Identifier id)` - fetches the entity by the given key. Also checks whether such an entity even exists.
 
+`public IEnumerator<Entity> GetEnumerator()` - Enumerator
+
 ## Overloads
 
 `public Entity this[Identifier id]` - overload for [ ] brackets. Runs `GetEntity` method.
