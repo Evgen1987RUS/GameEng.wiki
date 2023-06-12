@@ -1,3 +1,28 @@
+# Change Log @ 11.06.2023
+* Finished `GameConfiguration` class.
+### New methods for this class:
+`SetVariable(string name, dynamic value)` - sets new value for the specified property.
+
+`GetVariable(string name)` - fetches the value of the specified property.
+
+`ExecuteFile(string filePath)` - reassignes the values of the config in the internal buffer for these properties with the new values from the specified config file.
+
+`Save(string filePath)` - reassignes the values of the specified config in the .config file itself. New values are taken from the internal buffer.
+
+And a new overload `public dynamic this[string property]` which fetches the value from a property.
+***
+* Added a folder "config" with "default.config" file inside where most of the variable for the workings of the game are situated (e. g. fps, fovs, etc.)
+* New exception `NoPathFound`. Raised when the inputted path is not found in the directory
+* Added new field of EventSystem type to `Game` class.
+* Changed all of the variables to their config counterparts (if they had them).
+* New config property: "charmap". Contains symbols to visualise the game in the console.
+* New method `public IEnumerator<Entity> GetEnumerator()` in `EntitiesList` class.
+* New class `GameConsole` - used for visual representation of the game in the console.
+* Game implementation
+
+
+
+
 # Change Log @ 09.06.2023
 
 * Fixed "fisheye effect" in `GetRays` method.
