@@ -1,6 +1,6 @@
 # Change Log @ 11.06.2023
 * Finished `GameConfiguration` class.
-### New methods for this class:
+### New methods for `GameConfiguration` class:
 `SetVariable(string name, dynamic value)` - sets new value for the specified property.
 
 `GetVariable(string name)` - fetches the value of the specified property.
@@ -27,14 +27,14 @@ And a new overload `public dynamic this[string property]` which fetches the valu
 
 * Fixed "fisheye effect" in `GetRays` method.
 * Fixed potential bug when normalizing rays (length of a ray could have been equal to zero and return an error).
-* New calss `GameHyperEllipsoid` for actions with a hyper ellipsoid.
+* New class `GameHyperEllipsoid` for actions with a hyper ellipsoid.
 * New method `public override float? IntersectionDistance(Ray ray)` - calculates the distance to the intersaction point of a ray with the hyper ellipsoid.
 * New method `Rotation_3D(float angleX, float angleY, float angleZ)` for `GameHyperEllipsoid`. Rotates the ellipsoid by set angles.
 * New class `GameCanvas`. Used to draw the objects on the screen.
 * New method `public void Draw()`. It is used to draw the object on the canvas.
 * New method `public void Update(GameCamera gameCamera)`. It is used to update the camera.
 * New class `EventSystem`. Handles all of the events and harbors all of the methods tied to the events to make them operational. 
-### New methods for this class:
+### New methods for `EventSystem` class:
 
 `public void Add(string name)` - adds a new event into the dictionary.
 
